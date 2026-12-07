@@ -1,3 +1,14 @@
 {
-    "name": "Aphelia Beta"
+    "name": "Aphelia Beta",
+    "mac": {
+        "arm64": {
+            "version": "0.21.8",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.8/Aphelia-0.21.8-arm64.dmg",
+            "sha256": "353320691e881a47f734c4a88e06ab64388237a937505a8f746d4438548e7d1a",
+            "chromium": "158.0.8122.43",
+            "minimum_macos": "13.0",
+            "notes": "Beta: Aphelia Sync (pair devices, open tabs, Continue, Move tab, passwords, history, bookmarks, settings).",
+            "published": "2026-12-07T22:29:19.212001+00:00"
+        }
+    }
 }
