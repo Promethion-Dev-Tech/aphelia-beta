@@ -2,13 +2,13 @@
     "name": "Aphelia Beta",
     "mac": {
         "arm64": {
-            "version": "0.21.9",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.9/Aphelia-0.21.9-arm64.dmg",
-            "sha256": "5cb027d87ec6bbb1866baa3af3fdbe1654ae1b82de7d106f36ef30810319ba28",
+            "version": "0.21.10",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.10/Aphelia-0.21.10-arm64.dmg",
+            "sha256": "972e79a668e52cc69cc8659d4cb9eb16eea26107ed711b457911992aa75b8ad6",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "Beta 0.21.9: required first-run onboarding/tutorial; Aphelia Sync refinements (setup join, Continue, Move tab, control page).",
-            "published": "2026-12-07T23:21:19.879497+00:00"
+            "notes": "Beta 0.21.10: first-run tutorial replay, welcome/sync join polish, Restart tutorial from Home godmode.",
+            "published": "2026-12-07T23:41:25.305336+00:00"
         }
     }
 }
