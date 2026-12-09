@@ -1,14 +1,20 @@
 {
-    "name": "Aphelia Beta",
-    "mac": {
-        "arm64": {
-            "version": "0.21.12",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.12/Aphelia-0.21.12-arm64.dmg",
-            "sha256": "a47e01d860c2c4d440f9dbe6f0bfd06119bda365b502e9e35753465ca4525ceb",
-            "chromium": "158.0.8122.43",
-            "minimum_macos": "13.0",
-            "notes": "Beta 0.21.12: tutorial uses Horizon background without sun/moon so setup text stays readable; fresh-install cleanup path.",
-            "published": "2026-12-09T03:35:35.256688+00:00"
-        }
-    }
+    "name":  "Aphelia Beta",
+    "version":  "0.21.12",
+    "chromium":  "158.0.8122.51",
+    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.12/ApheliaSetup.exe",
+    "sha256":  "ec19257636986d1fb7fc935e2b0c7c8bc366bb2550d0125bef7ac22813226135",
+    "notes":  "Beta 0.21.12 for Windows: Sync, required tutorial, and Horizon setup sky (no sun/moon so setup text stays readable). Same beta as the Mac 0.21.12 build — updates only from aphelia-beta.",
+    "published":  "2026-12-09T12:58:13.5018640Z",
+    "mac":  {
+                "arm64":  {
+                              "version":  "0.21.12",
+                              "url":  "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.12/Aphelia-0.21.12-arm64.dmg",
+                              "sha256":  "a47e01d860c2c4d440f9dbe6f0bfd06119bda365b502e9e35753465ca4525ceb",
+                              "chromium":  "158.0.8122.43",
+                              "minimum_macos":  "13.0",
+                              "notes":  "Beta 0.21.12: tutorial uses Horizon background without sun/moon so setup text stays readable; fresh-install cleanup path.",
+                              "published":  "2026-12-09T03:35:35.256688+00:00"
+                          }
+            }
 }
