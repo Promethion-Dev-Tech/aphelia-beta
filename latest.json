@@ -8,13 +8,13 @@
     "published": "2026-12-09T12:58:13.5018640Z",
     "mac": {
         "arm64": {
-            "version": "0.21.13",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.13/Aphelia-0.21.13-arm64.dmg",
-            "sha256": "d210594a54e2cc98c504e3ea756485044d593fba2766911fdc5d035ae20319da",
+            "version": "0.21.14",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.14/Aphelia-0.21.14-arm64.dmg",
+            "sha256": "87029ce523286c88eb95814aabe264d1ec8d38a50479cfb55866f7534d77c7e2",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "Beta 0.21.13: same build as production 0.21.13 (Lumen multi-chat, connectors, Live Folders, Boosts, Notes, Easels, redesigned Settings, setup/sync improvements).",
-            "published": "2026-12-10T15:13:51.937690+00:00"
+            "notes": "Beta 0.21.14: fix slow OTA downloads (request priority MEDIUM instead of IDLE).",
+            "published": "2026-12-10T15:56:14.050779+00:00"
         }
     }
 }
