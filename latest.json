@@ -8,13 +8,13 @@
     "published": "2026-12-09T12:58:13.5018640Z",
     "mac": {
         "arm64": {
-            "version": "0.21.16",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.16/Aphelia-0.21.16-arm64.dmg",
-            "sha256": "83b4a9bc41e27791463de8ef69f7cad649ef0dcb03a4c98755e7b3e5f71c4658",
+            "version": "0.21.17",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.17/Aphelia-0.21.17-arm64.dmg",
+            "sha256": "059d5a09b30e48e1ce357820ec81340a5f9339afe42cb21099ff3857901d34a8",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "Aphelia beta 0.21.16, update from 0.21.15. Restart when Aphelia says it is ready.\n\n- Settings \u2192 Appearance adds Dark Mode, which forces dark colors on websites.\n- Closing the last tab keeps the window open and opens a new tab.\n- Cut, Copy, and Paste work inside Lumen.\n- Lumen\u2019s + button attaches the current page, files, or pasted text as context.\n- Hold the Back button to open page history; select several tabs, then move them or act on the selection; right-click a tab and choose Move to Space.\n- The System widget shows storage free space and uptime, not only CPU and RAM.\n- Long menus scroll, and Lumen still asks before any purchase even if you skip other confirmations.",
-            "published": "2026-12-11T22:08:40.134669+00:00"
+            "notes": "Aphelia beta 0.21.17, update from 0.21.16. Restart when Aphelia says it is ready.\n\n- While Aphelia is open, new beta releases can show up as soon as they land, instead of waiting for the next periodic check.",
+            "published": "2026-12-11T22:40:07.621197+00:00"
         }
     }
 }
