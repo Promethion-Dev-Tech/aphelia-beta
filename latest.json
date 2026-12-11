@@ -8,13 +8,13 @@
     "published": "2026-12-09T12:58:13.5018640Z",
     "mac": {
         "arm64": {
-            "version": "0.21.15",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.15/Aphelia-0.21.15-arm64.dmg",
-            "sha256": "5d4e67f3a8c9fa589393578143b514859ad1efb010a9d55497ec29412dd40425",
+            "version": "0.21.16",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.16/Aphelia-0.21.16-arm64.dmg",
+            "sha256": "83b4a9bc41e27791463de8ef69f7cad649ef0dcb03a4c98755e7b3e5f71c4658",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "Aphelia beta 0.21.15, update from 0.21.14. Restart when Aphelia says it is ready.\n\n- Easels are now Minds, and your old boards stay, with text boxes you can size, move, and restyle, plus new items that shift overlapping ones aside.\n- Favorites sit above a collapsible Pinned section, show in every Space, and collapse to a sideways row of icons, while Pinned tabs stay in the Space where you pinned them.\n- You can drag tabs between Favorites, Pinned, folders, and containers, put four tabs in split screen, and switch Spaces with a shorter swipe.\n- The extra menu-bar search icon is gone, and the Aphelia menu-bar button opens Quick Search in a small window.\n- Keyboard Shortcuts shows default and current keys, including Ctrl while you hold it, and lets you edit, reset, or add a shortcut that opens a link.\n- Right-click a site and choose Customize this page to change colors, restyle one element, or hide parts of the page, then use Undo saved page style to step back.\n- Lumen chats now have a queue, Stop, Send now, and a close button, and you can @mention a whole folder or attach text, Office files, images, and PDFs.\n- Settings \u2192 Connectors signs you into GitHub, Notion, Slack, Linear, Jira, and Confluence with no token to paste, and Read, Create, Update, and Delete start checked.\n- Uncheck any permission before you sign in, or change it later under Manage \u2192 Change access, and an existing connection keeps its current access until you do.\n- Lumen uses Read to search what you shared, and Create, Update, and Delete are saved on the connection for later.",
-            "published": "2026-12-11T07:12:13.594353+00:00"
+            "notes": "Aphelia beta 0.21.16, update from 0.21.15. Restart when Aphelia says it is ready.\n\n- Settings \u2192 Appearance adds Dark Mode, which forces dark colors on websites.\n- Closing the last tab keeps the window open and opens a new tab.\n- Cut, Copy, and Paste work inside Lumen.\n- Lumen\u2019s + button attaches the current page, files, or pasted text as context.\n- Hold the Back button to open page history; select several tabs, then move them or act on the selection; right-click a tab and choose Move to Space.\n- The System widget shows storage free space and uptime, not only CPU and RAM.\n- Long menus scroll, and Lumen still asks before any purchase even if you skip other confirmations.",
+            "published": "2026-12-11T22:08:40.134669+00:00"
         }
     }
 }
