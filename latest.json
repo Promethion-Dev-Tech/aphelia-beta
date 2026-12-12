@@ -1,20 +1,20 @@
 {
-    "name": "Aphelia Beta",
-    "version": "0.21.12",
-    "chromium": "158.0.8122.51",
-    "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.12/ApheliaSetup.exe",
-    "sha256": "ec19257636986d1fb7fc935e2b0c7c8bc366bb2550d0125bef7ac22813226135",
-    "notes": "Beta 0.21.12 for Windows: Sync, required tutorial, and Horizon setup sky (no sun/moon so setup text stays readable). Same beta as the Mac 0.21.12 build \u2014 updates only from aphelia-beta.",
-    "published": "2026-12-09T12:58:13.5018640Z",
-    "mac": {
-        "arm64": {
-            "version": "0.21.17",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.17/Aphelia-0.21.17-arm64.dmg",
-            "sha256": "059d5a09b30e48e1ce357820ec81340a5f9339afe42cb21099ff3857901d34a8",
-            "chromium": "158.0.8122.43",
-            "minimum_macos": "13.0",
-            "notes": "Aphelia beta 0.21.17, update from 0.21.16. Restart when Aphelia says it is ready.\n\n- While Aphelia is open, new beta releases can show up as soon as they land, instead of waiting for the next periodic check.",
-            "published": "2026-12-11T22:40:07.621197+00:00"
-        }
-    }
+    "name":  "Aphelia Beta",
+    "version":  "0.21.17",
+    "chromium":  "158.0.8122.52",
+    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.17/ApheliaSetup.exe",
+    "sha256":  "103c9d1457dd07699ac88ae72c4d4264089abcfab23e86f2008124defff94eb6",
+    "notes":  "Windows beta 0.21.17: Lumen chat tabs and history, app connectors, Boosts, Notes, Easels, refreshed menus, and live beta update notifications. Fixed chat titles staying on New chat after a reply.",
+    "published":  "2026-12-12T07:34:50.9101186Z",
+    "mac":  {
+                "arm64":  {
+                              "version":  "0.21.17",
+                              "url":  "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.17/Aphelia-0.21.17-arm64.dmg",
+                              "sha256":  "059d5a09b30e48e1ce357820ec81340a5f9339afe42cb21099ff3857901d34a8",
+                              "chromium":  "158.0.8122.43",
+                              "minimum_macos":  "13.0",
+                              "notes":  "Aphelia beta 0.21.17, update from 0.21.16. Restart when Aphelia says it is ready.\n\n- While Aphelia is open, new beta releases can show up as soon as they land, instead of waiting for the next periodic check.",
+                              "published":  "2026-12-11T22:40:07.621197+00:00"
+                          }
+            }
 }

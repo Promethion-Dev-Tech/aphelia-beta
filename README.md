@@ -4,7 +4,7 @@ Test builds of the Aphelia browser (PromethionTech) for people who want new feat
 
 ## Install (Windows)
 
-1. Download `ApheliaSetup.exe` from the [latest beta](https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/tag/beta-v0.21.12), or another `beta-v*` release that includes the Windows asset.
+1. Download `ApheliaSetup.exe` from the [latest beta](https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/tag/beta-v0.21.17), or another `beta-v*` release that includes the Windows asset.
 2. Run it. If SmartScreen warns, click **More info** then **Run anyway** (builds are not Authenticode-signed yet).
 3. Aphelia installs per-user under `%LOCALAPPDATA%\PromethionTech\Prism`.
 
