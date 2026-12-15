@@ -1,0 +1,37 @@
+name: Signal Aphelia update
+
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  signal:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Notify the update relay
+        env:
+          UPDATE_WEBHOOK_SECRET: ${{ secrets.UPDATE_WEBHOOK_SECRET }}
+        shell: bash
+        run: |
+          case "$GITHUB_REPOSITORY" in
+            Promethion-Dev-Tech/aphelia-beta) channel=beta ;;
+            Promethion-Dev-Tech/aphelia-releases) channel=production ;;
+            *) exit 1 ;;
+          esac
+          test -n "$UPDATE_WEBHOOK_SECRET"
+          payload=$(jq -cn --arg repo "$GITHUB_REPOSITORY" --arg ref "$GITHUB_REF" \
+            '{repository: {full_name: $repo}, ref: $ref, deleted: false}')
+          signature=$(printf '%s' "$payload" | python3 -c 'import hashlib, hmac, os, sys; print(hmac.new(os.environ["UPDATE_WEBHOOK_SECRET"].encode(), sys.stdin.buffer.read(), hashlib.sha256).hexdigest())')
+          curl --silent --show-error --fail --retry 5 --retry-all-errors \
+            --retry-max-time 180 --connect-timeout 10 --max-time 20 \
+            --header 'Content-Type: application/json' \
+            --header 'X-GitHub-Event: push' \
+            --header "X-Hub-Signature-256: sha256=$signature" \
+            --data-binary "$payload" --output /dev/null --write-out 'Update relay returned HTTP %{http_code}\n' \
+            "https://apheliabrowser.com/updates/github/$channel"
