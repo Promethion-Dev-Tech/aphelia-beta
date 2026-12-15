@@ -8,13 +8,13 @@
     "published": "2026-12-12T07:34:50.9101186Z",
     "mac": {
         "arm64": {
-            "version": "0.21.18",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.18/Aphelia-0.21.18-arm64.dmg",
-            "sha256": "e193a391b5da2504e66839aceb607af065970bee4577b3bd92fac6296968d9da",
+            "version": "0.21.19",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-beta/releases/download/beta-v0.21.19/Aphelia-0.21.19-arm64.dmg",
+            "sha256": "2d01069581c091ee9dd8faefc68bb752fda7681413baee0d16ded80b1d4273a2",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "Aphelia beta 0.21.18, update from 0.21.17. Restart when Aphelia says it is ready.\n\n- Move to the right edge and Lumen slides open. Ctrl+Shift+Y switches Lumen between that edge and the button on the search bar. Ctrl+Shift+L still opens it.\n- The shelf can hold a video. Picture in Picture parks there, with play, pause, jump back to the tab, or remove it.\n- Screenshots can capture the visible page, the full page, or one element. The image is copied and saved to Downloads.\n- Tabs you have not used can archive themselves. Set the wait on a Space, or archive a tab yourself, then open Archived tabs to bring one back.\n- Each Space can use a two-color gradient. View all Spaces shows every Space at once, and the shelf can search tabs.\n- When a shortcut belongs to both Aphelia and the page, Aphelia asks which should win. Ctrl+S can show the shelf or save the page.\n- Link Rules are in the page menu and in Library.\n- Space wallpapers and shared pins sync with your other copies of Aphelia.\n- In fullscreen, the window buttons stay available, and shelf shortcuts follow the window you are typing in.",
-            "published": "2026-12-14T19:43:38.756402+00:00"
+            "notes": "Aphelia 0.21.19 improves pairing with Aphelia Mobile. Desktop keeps the Spaces already on the Mac when it joins a Mobile sync group, so existing Spaces from both devices appear after pairing. When testing with the updated iOS build, check that saved passwords appear on both devices and that supported Desktop Home widgets appear in Spaces without a custom Mobile layout.",
+            "published": "2026-12-15T01:57:55.635867+00:00"
         }
     }
 }
